@@ -2,7 +2,7 @@
 
 ## Components
 
-[Forums (Discourse) component](https://github)
+[Forums (Discourse) component](https://github.com/RocketChat/GSoC-Community-Hub/wiki/Contributors-leaderboard-component)
 
 Realtime counters component
 
