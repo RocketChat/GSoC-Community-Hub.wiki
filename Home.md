@@ -1,11 +1,4 @@
-# Welcome to the GSoC-Community-Hub wiki!
+## GSoC-Community-Hub
 
-## Components
+The GSoC-Community-Hub is an open-source project designed to provide a ready-to-run hub for engaging and extending your Google Summer of Code (GSoC) community. It aims to facilitate collaboration, communication, and knowledge sharing among GSoC participants, mentors, and organizations.
 
-[Forums (Discourse) component](https://github.com/RocketChat/GSoC-Community-Hub/wiki/Forums-(Discourse)-component)
-
-[Realtime counters component](https://github.com/RocketChat/GSoC-Community-Hub/wiki/Realtime-counters-component)
-
-[Contributors leaderboard component](https://github.com/RocketChat/GSoC-Community-Hub/wiki/Contributors-leaderboard-component)
-
-[Middleware HQ stats component](https://github.com/RocketChat/GSoC-Community-Hub/wiki/Middleware-HQ-stats-component)
